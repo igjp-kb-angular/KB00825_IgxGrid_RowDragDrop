@@ -1,0 +1,17 @@
+<igx-grid #grid1
+  [data]="data"
+  [primaryKey]="'ID'"
+  [width]="'700px'" [height]="'300px'"
+  [displayDensity]="'compact'"
+  [rowDraggable]="true"
+  igxDrop (dropped)="onDropAllowed($event)">
+    <igx-column *ngFor="let c of columns"
+          [field]="c.field"
+          [header]="c.headerText"
+          [width]="c.width"
+          [resizable]="c.resizable"
+          [pinned]="c.pinned"
+          [sortable]="true"
+          [movable]="true">
+    </igx-column>
+</igx-grid>
